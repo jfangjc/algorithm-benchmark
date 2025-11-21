@@ -7,7 +7,7 @@
 
 class BFS : public Algorithm {
 public:
-    std::vector<int> findPath(const Matrix& graph, int start, int end) {
+    std::vector<int> findPath(const Matrix& graph, int start, int end) override {
         std::vector<int> path;
         std::queue<int> queue;
         std::vector<bool> visited(graph.size(), false);
@@ -33,5 +33,5 @@ public:
         return {};
     }
 
-    const char* getName() const { return "BFS"; }
+    const char* getName() const override { return "BFS"; }
 };

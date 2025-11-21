@@ -7,7 +7,7 @@
 
 class FloydWarshall : public Algorithm {
 public:
-    std::vector<int> findPath(const Matrix& graph, int start, int end) {
+    std::vector<int> findPath(const Matrix& graph, int start, int end) override {
         std::vector<std::vector<int>> dist(graph.size(), std::vector<int>(graph.size(), std::numeric_limits<int>::max()));
         std::vector<std::vector<int>> prev(graph.size(), std::vector<int>(graph.size(), std::numeric_limits<int>::max()));
 
@@ -55,5 +55,5 @@ public:
         return prev[end];
     }
 
-    const char* getName() const { return "FloydWarshall"; }
+    const char* getName() const override { return "FloydWarshall"; }
 };

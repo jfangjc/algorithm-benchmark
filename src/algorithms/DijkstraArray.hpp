@@ -6,7 +6,7 @@
 #include <limits>
 #include <vector>
 
-class DijstraArray : public Algorithm {
+class DijkstraArray : public Algorithm {
 private:
 public:
     std::vector<int> findPath(const Matrix &graph, int start, int end) override {

@@ -33,11 +33,11 @@ public:
         std::vector<std::shared_ptr<Algorithm>> algorithms = {
             std::make_shared<BFS>(),
             std::make_shared<DFS>(),
-            std::make_shared<DijstraArray>(),
-            std::make_shared<DijstraQueue>(),
+            std::make_shared<DijkstraArray>(),
+            std::make_shared<DijkstraQueue>(),
+            std::make_shared<DEsopoPape>(),
             std::make_shared<BellmanFord>(),
-            std::make_shared<FloydWarshall>(),
-            std::make_shared<DEsopoPape>()
+            std::make_shared<FloydWarshall>()
         };
 
         for (int i = 0; i < algorithms.size(); i++) {

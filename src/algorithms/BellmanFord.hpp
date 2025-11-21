@@ -7,7 +7,7 @@
 
 class BellmanFord : public Algorithm {
 public:
-    std::vector<int> findPath(const Matrix& graph, int start, int end) {
+    std::vector<int> findPath(const Matrix& graph, int start, int end) override {
         std::vector<int> dist(graph.size(), std::numeric_limits<int>::max());
         std::vector<int> prev(graph.size(), -1);
 
@@ -53,5 +53,5 @@ public:
         return prev;
     }
 
-    const char* getName() const { return "BellmanFord"; }
+    const char* getName() const override { return "BellmanFord"; }
 };

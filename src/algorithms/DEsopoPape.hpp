@@ -7,7 +7,7 @@
 
 class DEsopoPape : public Algorithm {
 public:
-    std::vector<int> findPath(const Matrix& graph, int start, int end) {
+    std::vector<int> findPath(const Matrix& graph, int start, int end) override {
         std::vector<int> dist(graph.size(), std::numeric_limits<int>::max() / 2);
         std::vector<int> state(graph.size(), 2);
         std::deque<int> q;
@@ -45,5 +45,5 @@ public:
         return {};
     }
 
-    const char* getName() const { return "DEsopoPape"; }
+    const char* getName() const override { return "DEsopoPape"; }
 };
