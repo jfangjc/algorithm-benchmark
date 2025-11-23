@@ -5,5 +5,5 @@
 
 class Benchmark {
 public:
-    static void start(std::shared_ptr<Algorithm> algorithm, long max_nodes, double ratio, bool weighted, bool directed);
+    static void start(std::shared_ptr<Algorithm> algorithm, long max_nodes, double ratio, bool weighted, bool directed, bool detail);
 };

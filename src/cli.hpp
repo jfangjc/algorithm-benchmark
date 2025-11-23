@@ -19,7 +19,7 @@ public:
         long nodes;
         double ratio;
         int choice;
-        bool weighted, directed;
+        bool weighted, directed, detail;
 
         std::cout << "Max number of nodes (Please be power of 10): ";
         std::cin >> nodes;
@@ -29,6 +29,8 @@ public:
         std::cin >> weighted;
         std::cout << "Directed?: ";
         std::cin >> directed;
+        std::cout << "Detail run results?: ";
+        std::cin >> detail;
 
         std::vector<std::shared_ptr<Algorithm>> algorithms = {
             std::make_shared<BFS>(),
@@ -46,6 +48,6 @@ public:
         std::cout << "Select an algorithm to benchmark: ";
         std::cin >> choice;
 
-        Benchmark::start(algorithms[choice], nodes, ratio, weighted, directed);
+        Benchmark::start(algorithms[choice], nodes, ratio, weighted, directed, detail);
     }
 };

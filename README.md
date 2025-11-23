@@ -7,9 +7,10 @@ This project contain some common Shortest path algorithms and a benchmarking sui
 - Use Google Benchmark as the main benchmarking framework.
 - A custom counter using the `MallocHook` from gperftools to calculate the memory usage.
 - A custom graph generator to create random graph that guarantee connection between start and end node.
+- Support outputting result from each benchmark run, and can be toggle by simply typing `1` to the prompt `Detail run results?:` when running the benchmark.
 
 ## Included Shortest path algorithms
-The implementation can be found in `src/algorithms/`:
+The implementation of the following algorithms can be found under `src/algorithms/`:
 - BFS
 - DFS
 - DijstraArray
@@ -45,7 +46,6 @@ You can now find and run benchmark under the `build/` directory and execute `pro
 ## Known Issues & Future Plans
 
 This project is a proof-of-concept and has a few limitations:
-- **No detail run result:** It doesn't output the data of each runs but only the average over the runs.
 - **Doesn't allow various stepping option:** Currently doesn't offer other nodes stepping option other then the default $step = 10^{\lfloor \log_{10}{(\lfloor \frac{N}{10} \rfloor)} \rfloor +1}$ ($N$ is the number of nodes).
 - **Special types of graph:** Currently doesn't support generating any special type of algorithms but only random graph with set number of nodes and edges.
 
